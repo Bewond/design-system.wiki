@@ -6,6 +6,8 @@ Aesthetic is defined as the philosophical theory or set of principles governing 
 
 ## Principles
 
+![Illustration by storytale.io](https://github.com/Bewond/design-system/blob/master/docs/assets/illustration02.png)
+
 ### Uniquely Unified
 Continuity and creativity must co-exist in design. The elements that bind all experiences are essential to providing a unified look, feel and tone. The innovative ways in which we use these elements delivers distinction and uniqueness.
 
