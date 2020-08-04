@@ -1,0 +1,1 @@
+![](https://github.com/Bewond/design-system/blob/master/docs/assets/bddesignsystem.png)
