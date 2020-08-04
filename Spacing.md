@@ -18,3 +18,5 @@ Use the spacing scale when building individual components. It includes small inc
 | `spacing-07` | 2      | 32 |
 | `spacing-08` | 2\.5   | 40 |
 | `spacing-09` | 3      | 48 |
+
+There are a few other non-token methods that can be used for spacing elements like `center`.
