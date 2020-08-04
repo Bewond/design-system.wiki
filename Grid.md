@@ -1,18 +1,8 @@
 ## Grid
 It’s fundamental to everything we design. The grid is the geometric foundation of all the visual elements of Bewond Design, from typography to columns, boxes, icons, and illustrations. It provides structure and guidance for all creative decision-making.
 
-## Grid fundamentals
+### Fundamentals
 The core concept of the grid is to divide or multiply by two, forming a visual rhythm. Fluid grids are built by division, whereas fixed grids are built with multiplication.
-
-### Fluid grid
-A fluid grid divides space by twos. This division is immediately evident in the column structure. Within a breakpoint, the column count is constant, and unit size scales with screen size. Choose a column count by starting with one, then divide by two as needed.
-
-### Fixed grid
-A fixed grid starts with a fixed unit size from the sizing scale, then tiles and wraps as needed, like text. To employ the concept, multiply box sizes by two and mix them together. \
-When tiling fixed boxes, the column count is not known in advance, but a grid emerges visually due to the use of a consistent sizing scale. On breakpoint boundaries, fixed sizing scales match column sizes.
-
-### Hybrid grid
-Hybrid grids are also frequent in practice, and hybrid boxes have properties of both.
 
 ## Base unit
 
@@ -25,6 +15,16 @@ For fluid grids, the column width is the base unit. Just as a box can span multi
 ![](https://github.com/Bewond/design-system/blob/master/docs/assets/grid02.svg)
 
 After determining your base size, multiply it as needed for each use. For box sizing, apply an aspect ratio too.
+
+## Fluid grid
+A fluid grid divides space by twos. This division is immediately evident in the column structure. Within a breakpoint, the column count is constant, and unit size scales with screen size. Choose a column count by starting with one, then divide by two as needed.
+
+## Fixed grid
+A fixed grid starts with a fixed unit size from the sizing scale, then tiles and wraps as needed, like text. To employ the concept, multiply box sizes by two and mix them together. \
+When tiling fixed boxes, the column count is not known in advance, but a grid emerges visually due to the use of a consistent sizing scale. On breakpoint boundaries, fixed sizing scales match column sizes.
+
+## Hybrid grid
+Hybrid grids are also frequent in practice, and hybrid boxes have properties of both.
 
 ## Aspect ratio
 When sizing boxes, constrain dimensions to one of the aspect ratios shown below whenever possible. Doing so will heighten the perception of unity between products. \
