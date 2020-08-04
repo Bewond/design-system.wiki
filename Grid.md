@@ -2,7 +2,7 @@
 It’s fundamental to everything we design. The grid is the geometric foundation of all the visual elements of Bewond Design, from typography to columns, boxes, icons, and illustrations. It provides structure and guidance for all creative decision-making.
 
 ### Fundamentals
-The core concept of the grid is to divide or multiply by two, forming a visual rhythm. (Fluid grids)[https://github.com/Bewond/design-system/wiki/Grid#fluid-grid] are built by division, whereas (fixed grids)[https://github.com/Bewond/design-system/wiki/Grid#fixed-grid] are built with multiplication.
+The core concept of the grid is to divide or multiply by two, forming a visual rhythm. [Fluid grids](https://github.com/Bewond/design-system/wiki/Grid#fluid-grid) are built by division, whereas [fixed grids](https://github.com/Bewond/design-system/wiki/Grid#fixed-grid) are built with multiplication.
 
 ## Base unit
 
