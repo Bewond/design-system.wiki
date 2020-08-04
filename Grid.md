@@ -27,6 +27,9 @@ When tiling fixed boxes, the column count is not known in advance, but a grid em
 Hybrid grids are also frequent in practice, and hybrid boxes have properties of both.
 
 ## Aspect ratio
+
+![](https://github.com/Bewond/design-system/blob/master/docs/assets/grid03.svg)
+
 When sizing boxes, constrain dimensions to one of the aspect ratios shown below whenever possible. Doing so will heighten the perception of unity between products. \
 Choose an aspect ratio from the table, then multiply the base unit in each dimension as needed to set width and height, maintaining the ratio in either portrait or landscape.
 
