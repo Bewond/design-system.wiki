@@ -34,4 +34,4 @@ The layout scale is used for arranging components and other UI parts into a full
 | `layout-06`  | 6    | 96  |
 | `layout-07`  | 10   | 160 |
 
-The Carbon grid is the encouraged way to horizontally space UI elements. The layout scale is most commonly used for vertical spacing, but it can also be applied for horizontal spacing when appropriate, especially in the case of fixed spacing.
+The Grid is the encouraged way to horizontally space UI elements. The layout scale is most commonly used for vertical spacing, but it can also be applied for horizontal spacing when appropriate, especially in the case of fixed spacing.
