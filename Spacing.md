@@ -2,7 +2,7 @@
 Every part of a UI should be intentional including the empty space between elements. The amount of space between items creates relationships and hierarchy.
 
 ## Two scales
-Carbon has two spacing scales; one for general spacing within components and the other for layout spacing. Both are designed to complement the existing components and typography throughout the system. The two scales have certain overlapping values that serve two different roles.
+There are two spacing scales; one for general spacing within components and the other for layout spacing. Both are designed to complement the existing components and typography throughout the system. The two scales have certain overlapping values that serve two different roles.
 
 ### Spacing scale
 Use the spacing scale when building individual components. It includes small increments needed to create appropriate spatial relationships for detail-level designs. This scale is applied and used within all Bewond components.
