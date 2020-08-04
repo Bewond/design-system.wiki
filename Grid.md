@@ -18,3 +18,5 @@ When tiling fixed boxes, the column count is not known in advance, but a grid em
 
 ### Hybrid grid
 Hybrid grids are also frequent in practice, and hybrid boxes have properties of both.
+
+![](https://github.com/Bewond/design-system/blob/master/docs/assets/grid02.svg)
