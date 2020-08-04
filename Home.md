@@ -5,7 +5,7 @@ Aesthetic is defined as the philosophical theory or set of principles governing 
 ## Principles
 
 ### Uniquely Unified
-In order to guide, continuity and creativity must co-exist in design. Both of these qualities must be recognizable. Successful systems require both fixed and fluid elements of expression. The elements that bind all experiences are essential to providing a unified look, feel and tone. The innovative ways in which we use these elements delivers distinction and uniqueness.
+Continuity and creativity must co-exist in design. Successful systems require both fixed and fluid elements of expression. The elements that bind all experiences are essential to providing a unified look, feel and tone. The innovative ways in which we use these elements delivers distinction and uniqueness.
 
 ### Expertly Executed
 Every execution of Bewond should exude expertise. We embrace the best of the best. And we never limit the impact of our ideas to our own abilities to deliver completely our design intent.
