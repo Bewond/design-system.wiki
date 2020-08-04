@@ -36,4 +36,4 @@ Choose an aspect ratio from the table, then multiply the base unit in each dimen
 
 ## Components
 Components can be sized like other boxes: either fixed or fluid, and often hybrid, with fixed height and fluid width. When interior space within a component is cramped, use the minor sizing scale: \
-When multiple components adhere to the same scale, grid relationships naturally emerge. For example, vertically aligning form fields such as checkboxes and radio buttons produces a grid effect when interior spacing is consistent.
+When multiple components adhere to the same scale, grid relationships naturally emerge.
