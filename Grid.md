@@ -20,7 +20,7 @@ After determining your base size, multiply it as needed for each use. For box si
 A fluid grid divides space by twos. This division is immediately evident in the column structure. Within a breakpoint, the column count is constant, and unit size scales with screen size. Choose a column count by starting with one, then divide by two as needed.
 
 ## Fixed grid
-A fixed grid starts with a fixed unit size from the sizing scale, then tiles and wraps as needed, like text. To employ the concept, multiply box sizes by two and mix them together. \
+A fixed grid starts with a fixed unit size from the [sizing scale](https://github.com/Bewond/design-system/wiki/Grid#sizing-scale), then tiles and wraps as needed, like text. To employ the concept, multiply box sizes by two and mix them together. \
 When tiling fixed boxes, the column count is not known in advance, but a grid emerges visually due to the use of a consistent sizing scale. On breakpoint boundaries, fixed sizing scales match column sizes.
 
 ## Hybrid grid
