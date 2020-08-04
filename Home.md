@@ -11,4 +11,4 @@ In order to guide, continuity and creativity must co-exist in design. Both of th
 Every execution of Bewond should exude expertise. We embrace the best of the best. And we never limit the impact of our ideas to our own abilities to deliver completely our design intent.
 
 ### Positively Progressive
-To guide is to lead. We are a Company with a history of firsts, including ‘good design’. We are forward thinkers, futurists. We believe in and are dedicated to advancing the world around us, positively, progressively. Every design should present these qualities.
+We believe in and are dedicated to advancing the world around us, positively, progressively. Every design should present these qualities.
