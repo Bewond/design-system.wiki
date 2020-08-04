@@ -1,5 +1,5 @@
 ## Spacing
-Spacing is an important part of visual design. BDS (Bewond Design System) takes a lot of the guesswork out of spacing to help designers deliver clear, functional layouts.
+Every part of a UI should be intentional including the empty space between elements. The amount of space between items creates relationships and hierarchy.
 
 ## Two scales
 Carbon has two spacing scales; one for general spacing within components and the other for layout spacing. Both are designed to complement the existing components and typography throughout the system. The two scales have certain overlapping values that serve two different roles.
@@ -20,3 +20,18 @@ Use the spacing scale when building individual components. It includes small inc
 | `spacing-09` | 3      | 48 |
 
 There are a few other non-token methods that can be used for spacing elements like `center`.
+
+### Layout scale
+The layout scale is used for arranging components and other UI parts into a full page layout. It has larger increments that are used to control the density of a design. Use the smaller layout tokens to create more dense compositions and direct relationships. Use the larger tokens to increase the amount of white space and to disassociate sections.
+
+| Token        | rem  | px  |
+|--------------|------|-----|
+| `layout-01`  | 1    | 16  |
+| `layout-02`  | 1\.5 | 24  |
+| `layout-03`  | 2    | 32  |
+| `layout-04`  | 3    | 48  |
+| `layout-05`  | 4    | 64  |
+| `layout-06`  | 6    | 96  |
+| `layout-07`  | 10   | 160 |
+
+The Carbon grid is the encouraged way to horizontally space UI elements. The layout scale is most commonly used for vertical spacing, but it can also be applied for horizontal spacing when appropriate, especially in the case of fixed spacing.
