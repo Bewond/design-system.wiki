@@ -9,6 +9,8 @@ The basic unit of Grid geometry is the 8-pixel square atom unit. Multiples of at
 ## Grid fundamentals
 The core concept of the 2x Grid is to divide or multiply by two, forming a visual rhythm. Fluid grids are built by division, whereas fixed grids are built with multiplication.
 
+![](https://github.com/Bewond/design-system/blob/master/docs/assets/grid02.svg)
+
 ### Fluid grid
 A fluid grid divides space by twos. This division is immediately evident in the 2x column structure. Within a breakpoint, the column count is constant, and unit size scales with screen size. Choose a column count by starting with one, then divide by two as needed:
 
@@ -18,5 +20,3 @@ When tiling fixed boxes, the column count is not known in advance, but a grid em
 
 ### Hybrid grid
 Hybrid grids are also frequent in practice, and hybrid boxes have properties of both.
-
-![](https://github.com/Bewond/design-system/blob/master/docs/assets/grid02.svg)
