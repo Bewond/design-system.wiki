@@ -1,3 +1,5 @@
+![Grid](https://github.com/Bewond/design-system/blob/master/docs/assets/grid01.svg)
+
 ## Grid
 It’s fundamental to everything we design. The Grid is the geometric foundation of all the visual elements of Bewond Design, from typography to columns, boxes, icons, and illustrations. It provides structure and guidance for all creative decision-making.
 
