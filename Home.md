@@ -1,4 +1,4 @@
-![](https://github.com/Bewond/design-system/blob/master/docs/assets/illustration01.png)
+![Illustration by storytale.io](https://github.com/Bewond/design-system/blob/master/docs/assets/illustration01.png)
 
 ## Point of view
 
