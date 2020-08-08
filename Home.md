@@ -14,5 +14,3 @@ Every execution of Bewond should exude expertise. We never limit the impact of o
 
 ### Positively Progressive
 We believe in and are dedicated to advancing the world around us, positively, progressively. Every design should present these qualities.
-
-![Illustration by storytale.io](https://github.com/Bewond/design-system/blob/master/docs/assets/illustration02.png)
