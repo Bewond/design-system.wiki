@@ -11,7 +11,7 @@ At breakpoint boundaries, mini units divide the screen into a fixed master grid,
 ## Sizing scale
 
 ### Fixed base unit
-Use this fixed sizing scale, comprised of select [mini unit]() multiples, when sizing icons, tiling boxes, and applying vertical margin space.
+Use this fixed sizing scale, comprised of select [mini unit](https://github.com/Bewond/design-system/wiki/Grid#mini-unit) multiples, when sizing icons, tiling boxes, and applying vertical margin space.
 ![Grid](https://github.com/Bewond/design-system/blob/master/docs/assets/grid01.svg)
 
 ### Fluid base unit
