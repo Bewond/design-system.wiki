@@ -5,7 +5,8 @@ It’s fundamental to everything we design. The grid is the geometric foundation
 The core concept of the grid is to divide or multiply by two, forming a visual rhythm. [Fluid grids](https://github.com/Bewond/design-system/wiki/Grid#fluid-grid) are built by division, whereas [fixed grids](https://github.com/Bewond/design-system/wiki/Grid#fixed-grid) are built with multiplication.
 
 ## Mini unit
-The basic unit of grid geometry is the 8-pixel square mini unit. Multiples of mini units compose the dimensions of columns, rows, boxes, along with their margins and padding. The mini unit adapts to your content while maintaining a consistent visual rhythm.
+The basic unit of grid geometry is the 8-pixel square mini unit. Multiples of mini units compose the dimensions of columns, rows, boxes, along with their margins and padding. The mini unit adapts to your content while maintaining a consistent visual rhythm. \
+For devices with very small screens, a 4-pixel square mini unit can be used.
 
 ## Sizing scale
 
