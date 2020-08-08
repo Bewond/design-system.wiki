@@ -1,2 +1,2 @@
 ## Resources
-Everything you need to work with, learn about, and contribute to Carbon.
+Everything you need to work with, learn about, and contribute to BDS.
