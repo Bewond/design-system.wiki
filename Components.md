@@ -61,5 +61,5 @@ A toggle is used to quickly switch between two possible states. They are commonl
 ## Tooltip
 Tooltips display additional information upon click, hover, or focus. The information should be contextual, useful, and nonessential.
 
-## UI shell
+## Shell
 A shell is a collection of components shared by all products within a platform. It provides a common set of interaction patterns that persist between and across products.
