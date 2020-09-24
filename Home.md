@@ -6,9 +6,10 @@ Aesthetic is defined as the philosophical theory or set of principles governing 
 
 ### Consistent
 Continuity and creativity must co-exist in design. The elements that bind all experiences are essential to providing a unified look, feel and tone.
+every element and component of Carbon was designed from the ground up to work elegantly together to ensure consistent, cohesive user experiences.
 
 ### Flexible
-We never limit the impact of our ideas to our own abilities to deliver completely our design intent.
+We never limit the impact of our ideas to our own abilities to deliver completely our design intent. The system’s modularity ensures maximum flexibility in execution. Its components are designed to work seamlessly with each other, in whichever combination suits the needs of the user.
 
 ### Progressive
 We believe in and are dedicated to advancing the world around us, positively, progressively. Every design should present these qualities.
