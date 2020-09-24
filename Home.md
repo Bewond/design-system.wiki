@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/Bewond/design-system/blob/master/docs/assets/bdcomponents-flutter.png" width="100%" alt="BDS" />
+<img src="https://github.com/Bewond/design-system/blob/master/docs/assets/BDS/BDS-Guidelines.png" width="100%" alt="BDS" />
 </p>
 
 ## Point of view
