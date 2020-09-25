@@ -12,4 +12,29 @@ BDS uses type tokens and themes to manage typography. Type tokens are pre-set co
 Productive type is reserved for use in product design, where the user needs to focus on tasks. The Productive styles are curated to create a series of clear user expectations about hierarchy. Expressive type, on the other hand, allows for a more dramatic, graphic use of type in editorial and marketing design — which many users would find distracting in product.
 
 ## Typeface: BDSans
-BDS uses the open-source typeface BDSans. It has been carefully designed to meet Bewond’s needs. BDSans can be accessed and downloaded from the GitHub Repo.
+BDS uses the open-source typeface BDSans (currently in development). It has been carefully designed to meet Bewond’s needs. BDSans can be accessed and downloaded from the GitHub Repo.
+
+#### Sans-serif font stack
+`font-family: 'BDSans', 'Helvetica Neue', Arial, sans-serif;`
+
+## Other Typefaces
+BDSans can be used in conjunction with other characters, [Roboto](https://fonts.google.com/specimen/Roboto) and [IBM Plex](https://fonts.google.com/specimen/IBM+Plex+Sans) are recommended.
+
+## BDS Productive type set
+Productive type is reserved for use in product design, where the user needs to focus on tasks.
+
+### Supporting styles
+| Token          | Description                                                                              | Data                                                                                                                        |
+|----------------|------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| `code-01`        | This is for inline code snippets and smaller code elements.                              | **Type**: IBM Plex Mono<br>**Size**: 12px / .75rem<br>**Line-height**: 16px / 1em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: .32px     |
+| `code-02`        | This is for large code snippets and larger code elements.                                | **Type**: IBM Plex Mono<br>**Size**: 14px / .875rem<br>**Line-height**: 20px / 1.25em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: .32px |
+| `label-01`       | This is for field labels in components and error messages.                               | **Type**: Roboto<br>**Size**: 12px / .75rem<br>**Line-height**: 16px / 1em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: .32px     |
+| `helper-text-01` | This is for explanatory helper text that appears below a field title within a component. | **Type**: Roboto<br>**Size**: 12px / .75rem<br>**Line-height**: 16px / 1em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: .32px     |
+
+### Body
+| Token         | Description                                                                                                                                                                                                                                                                                                                                          | Data                                                                                                                  |
+|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
+| body-short-01 | This is for short paragraphs with no more than four lines and<br>is commonly used in components.                                                                                                                                                                                                                                                     | Type: BDSans<br>Size: 14px / .875rem<br>Line-height: 18px / 1.125em<br>Weight: 400 / Regular<br>Letter-spacing: .16px |
+| body-long-01  | This is commonly used in both the expressive and the productive type<br>theme layouts for long paragraphs with more than four lines.<br>It is a good size for comfortable, long-form reading.<br>Use this for longer body copy in components such as accordion or structured list.<br>Always left-align this type; never center it.                  | Type: BDSans<br>Size: 14px / .875rem<br>Line-height: 20px / 1.25em<br>Weight: 400 / Regular<br>Letter-spacing: .16px  |
+| body-short-02 | This is for short paragraphs with no more than four lines and<br>is commonly used in the expressive type theme for layouts.                                                                                                                                                                                                                          | Type: BDSans<br>Size: 16px / 1rem<br>Line-height: 22px / 1.375em<br>Weight: 400 / Regular<br>Letter-spacing: 0px      |
+| body-long-02  | This is commonly used in the expressive type theme layouts<br> for long paragraphs with more than four lines.<br>The looser line height and larger size makes for comfortable,<br>long-form reading, in mediums that allow for more space.<br>This size type is rarely used for body copy in components.<br>Always left-align type; never center it. | Type: BDSans<br>Size: 16px / 1rem<br>Line-height: 24px / 1.5em<br>Weight: 400 / Regular<br>Letter-spacing: 0px        |
