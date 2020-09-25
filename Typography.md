@@ -10,3 +10,6 @@ BDS uses type tokens and themes to manage typography. Type tokens are pre-set co
 
 ### Productive and Expressive type sets
 Productive type is reserved for use in product design, where the user needs to focus on tasks. The Productive styles are curated to create a series of clear user expectations about hierarchy. Expressive type, on the other hand, allows for a more dramatic, graphic use of type in editorial and marketing design — which many users would find distracting in product.
+
+## Typeface: BDSans
+BDS uses the open-source typeface BDSans. It has been carefully designed to meet Bewond’s needs. BDSans can be accessed and downloaded from the GitHub Repo.
