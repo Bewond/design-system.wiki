@@ -49,3 +49,8 @@ Productive type is reserved for use in product design, where the user needs to f
 | `productive-heading-05` | This is for layout headings.               | **Type**: BDSans<br>**Size**: 32px / 2rem<br>**Line-height**: 40px / 2.5em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: 0px          |
 | `productive-heading-06` | This is for layout headings.               | **Type**: BDSans<br>**Size**: 42px / 2.625rem<br>**Line-height**: 50px / 3.125em<br>**Weight**: 300 / Light<br>**Letter-spacing**: 0px      |
 | `productive-heading-07` | This is for layout headings.               | **Type**: BDSans<br>**Size**: 54px / 3.375rem<br>**Line-height**: 64px / 4em<br>**Weight**: 300 / Light<br>**Letter-spacing**: 0px          |
+
+##Expressive type sets
+Expressive type is reserved for use in editorial and digital marketing experiences which may require more dynamic typographic hierarchies and more variety in the Heading scale.
+
+[Todo]
