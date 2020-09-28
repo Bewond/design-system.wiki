@@ -18,6 +18,7 @@ There are two default themes. The light theme use White and Gray 10 backgrounds,
 
 ## Tokens by theme
 ### White
+#### Core color tokens
 
 | Token | Role | Value |
 |--------------------|----------------------------------------------------------------------------|--------------------------------|
@@ -49,3 +50,39 @@ There are two default themes. The light theme use White and Gray 10 backgrounds,
 | `inverse-support-02` | Success in high contrast moments | **Green 40**<br>—<br>#42be65 |
 | `inverse-support-03` | Warning in high contrast moments | **Yellow**<br>—<br>#f1c21b |
 | `overlay-01` | Background overlay | **Gray 100**<br>—<br>#161616 @ 50% |
+
+#### Interactive color tokens
+
+### Gray 100
+#### Core color tokens
+
+| Token | Role | Value |
+|--------------------|----------------------------------------------------------------------------|--------------------------------|
+| `ui-background` | Default page background | **Gray 100**<br>—<br>#161616 |
+| `interactive-01` | Primary interactive color;<br>Primary buttons | **Blue 60**<br>—<br>#0f62fe |
+| `interactive-02` | Secondary interactive color;<br>Secondary button | **Gray 60**<br>—<br>#6f6f6f |
+| `interactive-03` | 4.5:1 AA contrast;<br>Tertiary button | **White**<br>—<br>#ffffff |
+| `interactive-04` | 3:1 AA contrast;<br>Selected elements;<br>Active elements;<br>Accent icons | **Blue 50**<br>—<br>#4589ff |
+| `danger` | Danger button background;<br>3:1 AA contrast | **Red 60**<br>—<br>#da1e28 |
+| `ui-01` | Container background on $ui-background;<br>Secondary page background | **Gray 90**<br>—<br>#262626 |
+| `ui-02` | Container background on $ui-01;<br>`Light` variant background | **Gray 80**<br>—<br>#393939 |
+| `ui-03` | Subtle border;<br>Tertiary background | **Gray 80**<br>—<br>#393939 |
+| `ui-04` | 3:1 aa element contrast;<br>Medium contrast border | **Gray 60**<br>—<br>#6f6f6f |
+| `ui-05` | 4.5:1 aa element contrast;<br>High contrast border;Emphasis elements | **Gray 10**<br>—<br>#f4f4f4 |
+| `decorative-01` | “Light” variant elements | Gray 70<br>—<br>#525252 |
+| `text-01` | Primary text;<br>Body copy;<br>Headers;<br>Hover text color for $text-02 | **Gray 10**<br>—<br>#f4f4f4 |
+| `text-02` | Secondary text;<br>Input labels | **Gray 30**<br>—<br>#c6c6c6 |
+| `text-03` | Placeholder text | **Gray 60**<br>—<br>#6f6f6f |
+| `text-error` | Error message text | **Red 40**<br>—<br>#ff8389 |
+| `icon-01` | Primary icons | **Gray 10**<br>—<br>#f4f4f4 |
+| `icon-02` | Secondary icons | **Gray 30**<br>—<br>#c6c6c6 |
+| `field-01` | Default input fields;Fields on $ui-backgrounds | **Gray 90**<br>—<br>#262626 |
+| `inverse-01` | Inverse text color;Inverse icon color | **Gray 100**<br>—<br>#161616 |
+| `inverse-02` | High contrast backgrounds;High contrast elements | **Gray 10**<br>—<br>#f4f4f4 |
+| `support-01` | Error | **Red 50**<br>—<br>#fa4d56 |
+| `support-02` | Success | **Green 40**<br>—<br>#42be65 |
+| `support-03` | Warning | **Yellow**<br>—<br>#f1c21b |
+| `inverse-support-01` | Danger in high contrast moments | **Red 60**<br>—<br>#da1e28 |
+| `inverse-support-02` | Success in high contrast moments | **Green 50**<br>—<br>#24a148 |
+| `inverse-support-03` | Warning in high contrast moments | **Yellow**<br>—<br>#f1c21b |
+| `overlay-01` | Background overlay | **Gray 100**<br>—<br>#161616 @ 70% |
