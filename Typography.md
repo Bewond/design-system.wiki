@@ -76,8 +76,9 @@ BDSans can be used in conjunction with other characters, [Roboto](https://fonts.
   </tr>
   <tr>
     <td><code>body-long-02</code></td>
-    <td>This is commonly used in the expressive type theme layouts for long paragraphs<br> with more than four lines.
-      The looser line height and larger size makes<br> for comfortable, long-form reading, in mediums that allow for
+    <td>This is commonly used in the expressive type theme layouts<br> for long paragraphs with more than four
+      lines.<br>
+      The looser line height and larger size makes for comfortable,<br> long-form reading, in mediums that allow for
       more
       space.<br> This size type is rarely used for body copy in components.<br> Always left-align type; never center it.
     </td>
