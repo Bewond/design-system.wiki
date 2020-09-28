@@ -17,6 +17,8 @@ A single token can be associated with multiple roles, but only if the color valu
 There are two default themes. The light theme use White and Gray 10 backgrounds, and the dark theme use Gray 100 and Gray 90 backgrounds. Default color tokens are provided for each component based on the primary background color.
 
 ## Tokens by theme
+In some cases, it is helpful to apply light components to dark backgrounds or dark components to light backgrounds. This technique is useful to focus attention or create visual tension.
+
 ### White
 #### Core color tokens
 
