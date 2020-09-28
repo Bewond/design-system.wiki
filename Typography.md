@@ -20,7 +20,7 @@ BDS uses the open-source typeface BDSans (currently in development). It has been
 ## Other Typefaces
 BDSans can be used in conjunction with other characters, [Roboto](https://fonts.google.com/specimen/Roboto) and [IBM Plex](https://fonts.google.com/specimen/IBM+Plex+Sans) are recommended.
 
-## Basic type set
+## Basic typeset
 
 ### Supporting styles
 | Token          | Description                                                                              | Data                                                                                                                        |
@@ -31,26 +31,151 @@ BDSans can be used in conjunction with other characters, [Roboto](https://fonts.
 | `helper-text-01` | This is for explanatory helper text that appears below a<br>field title within a component. | **Type**: Roboto<br>**Size**: 12px / .75rem<br>**Line-height**: 16px / 1em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: .32px     |
 
 ### Body
-| Token         | Description                                                                                                                                                                                                                                                                                                                                          | Data                                                                                                                  |
-|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
-| `body-short-01` | This is for short paragraphs with no more than four lines and<br>is commonly used in components.                                                                                                                                                                                                                                                     | **Type**: Roboto<br>**Size**: 14px / .875rem<br>**Line-height**: 18px / 1.125em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: .16px |
-| `body-long-01`  | This is commonly used in both the expressive and the productive<br>type theme layouts for long paragraphs with more than four lines.<br>It is a good size for comfortable, long-form reading.<br>Use this for longer body copy in components such as<br>accordion or structured list.<br>Always left-align this type; never center it.                  | **Type**: Roboto<br>**Size**: 14px / .875rem<br>**Line-height**: 20px / 1.25em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: .16px  |
-| `body-short-02` | This is for short paragraphs with no more than four lines and<br>is commonly used in the expressive type theme for layouts.                                                                                                                                                                                                                          | **Type**: BDSans<br>**Size**: 16px / 1rem<br>**Line-height**: 22px / 1.375em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: 0px      |
-| `body-long-02`  | This is commonly used in the expressive type theme layouts<br> for long paragraphs with more than four lines.<br>The looser line height and larger size makes for comfortable,<br>long-form reading, in mediums that allow for more space.<br>This size type is rarely used for body copy in components.<br>Always left-align type; never center it. | **Type**: BDSans<br>**Size**: 16px / 1rem<br>**Line-height**: 24px / 1.5em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: 0px        |
+<table>
+  <tr>
+    <th>Token</th>
+    <th>Description</th>
+    <th>Data</th>
+  </tr>
+  <tr>
+    <td><code>body-short-01</code></td>
+    <td>This is for short paragraphs with no more than four lines and is commonly used in components.</td>
+    <td>
+      <strong>Type: </strong>Roboto<br>
+      <strong>Size: </strong>14px / .875rem<br>
+      <strong>Line-height: </strong>18px / 1.125em<br>
+      <strong>Weight: </strong>400 / Regular<br>
+      <strong>Letter-spacing: </strong>.16px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>body-long-01</code></td>
+    <td>This is commonly used in both the expressive and the productive type theme layouts for long paragraphs with more<br>
+      than four lines. It is a good size for comfortable, long-form reading. Use this for longer body copy in components<br>
+      such as accordion or structured list. Always left-align this type; never center it.</td>
+    <td>
+      <strong>Type: </strong>Roboto<br>
+      <strong>Size: </strong>14px / .875rem<br>
+      <strong>Line-height: </strong>20px / 1.25em<br>
+      <strong>Weight: </strong>400 / Regular<br>
+      <strong>Letter-spacing: </strong>.16px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>body-short-02</code></td>
+    <td>This is for short paragraphs with no more than four lines and is commonly used in the expressive type theme for<br>
+      layouts.</td>
+    <td>
+      <strong>Type: </strong>BDSans<br>
+      <strong>Size: </strong>16px / 1rem<br>
+      <strong>Line-height: </strong>22px / 1.375em<br>
+      <strong>Weight: </strong>400 / Regular<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>body-long-02</code></td>
+    <td>This is commonly used in the expressive type theme layouts for long paragraphs with more than four lines. The<br>
+      looser line height and larger size makes for comfortable, long-form reading, in mediums that allow for more space.<br>
+      This size type is rarely used for body copy in components. Always left-align type; never center it.</td>
+    <td>
+      <strong>Type: </strong>BDSans<br>
+      <strong>Size: </strong>16px / 1rem<br>
+      <strong>Line-height: </strong>24px / 1.5em<br>
+      <strong>Weight: </strong>400 / Regular<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+</table>
 
-## Productive type set
+## Productive typeset
 Productive type is reserved for use in product design, where the user needs to focus on tasks.
 
 ### Headings
-| Token                 | Description                                | Data                                                                                                                    |
-|-----------------------|--------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| `productive-heading-01` | This is for component and layout headings. | **Type**: BDSans<br>**Size**: 14px / .875rem<br>**Line-height**: 18px / 1.125em<br>**Weight**: 600 / Semi-Bold<br>**Letter-spacing**: .16px |
-| `productive-heading-02` | This is for component and layout headings. | **Type**: BDSans<br>**Size**: 16px / 1rem<br>**Line-height**: 22px / 1.375em<br>**Weight**: 600 / Semi-Bold<br>**Letter-spacing**: 0px      |
-| `productive-heading-03` | This is for component and layout headings. | **Type**: BDSans<br>**Size**: 20px / 1.25rem<br>**Line-height**: 28px / 1.75em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: 0px      |
-| `productive-heading-04` | This is for layout headings.               | **Type**: BDSans<br>**Size**: 28px / 1.75rem<br>**Line-height**: 36px / 2.25em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: 0px      |
-| `productive-heading-05` | This is for layout headings.               | **Type**: BDSans<br>**Size**: 32px / 2rem<br>**Line-height**: 40px / 2.5em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: 0px          |
-| `productive-heading-06` | This is for layout headings.               | **Type**: BDSans<br>**Size**: 42px / 2.625rem<br>**Line-height**: 50px / 3.125em<br>**Weight**: 300 / Light<br>**Letter-spacing**: 0px      |
-| `productive-heading-07` | This is for layout headings.               | **Type**: BDSans<br>**Size**: 54px / 3.375rem<br>**Line-height**: 64px / 4em<br>**Weight**: 300 / Light<br>**Letter-spacing**: 0px          |
+<table>
+  <tr>
+    <th>Token</th>
+    <th>Description</th>
+    <th>Data</th>
+  </tr>
+  <tr>
+    <td><code>productive-heading-01</code></td>
+    <td>This is for component and layout headings.</td>
+    <td>
+      <strong>Type: </strong>BDSans<br>
+      <strong>Size: </strong>14px / .875rem<br>
+      <strong>Line-height: </strong>18px / 1.125em<br>
+      <strong>Weight: </strong>600 / Semi-Bold<br>
+      <strong>Letter-spacing: </strong>.16px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>productive-heading-02</code></td>
+    <td>This is for component and layout headings.</td>
+    <td>
+      <strong>Type: </strong>BDSans<br>
+      <strong>Size: </strong>16px / 1rem<br>
+      <strong>Line-height: </strong>22px / 1.375em<br>
+      <strong>Weight: </strong>600 / Semi-Bold<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>productive-heading-03</code></td>
+    <td>This is for component and layout headings.</td>
+    <td>
+      <strong>Type: </strong>BDSans<br>
+      <strong>Size: </strong>20px / 1.25rem<br>
+      <strong>Line-height: </strong>28px / 1.75em<br>
+      <strong>Weight: </strong>400 / Regular<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>productive-heading-04</code></td>
+    <td>This is for layout headings.</td>
+    <td>
+      <strong>Type: </strong>BDSans<br>
+      <strong>Size: </strong>28px / 1.75rem<br>
+      <strong>Line-height: </strong>36px / 2.25em<br>
+      <strong>Weight: </strong>400 / Regular<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>productive-heading-05</code></td>
+    <td>This is for layout headings.</td>
+    <td>
+      <strong>Type: </strong>BDSans<br>
+      <strong>Size: </strong>32px / 2rem<br>
+      <strong>Line-height: </strong>40px / 2.5em<br>
+      <strong>Weight: </strong>400 / Regular<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>productive-heading-06</code></td>
+    <td>This is for layout headings.</td>
+    <td>
+      <strong>Type: </strong>BDSans<br>
+      <strong>Size: </strong>42px / 2.625rem<br>
+      <strong>Line-height: </strong>50px / 3.125em<br>
+      <strong>Weight: </strong>300 / Light<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>productive-heading-07</code></td>
+    <td>This is for layout headings.</td>
+    <td>
+      <strong>Type: </strong>BDSans<br>
+      <strong>Size: </strong>54px / 3.375rem<br>
+      <strong>Line-height: </strong>64px / 4em<br>
+      <strong>Weight: </strong>300 / Light<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+</table>
 
 ## Expressive type sets
 Expressive type is reserved for use in editorial and digital marketing experiences which may require more dynamic typographic hierarchies and more variety in the Heading scale.
