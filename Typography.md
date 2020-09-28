@@ -64,7 +64,7 @@ BDSans can be used in conjunction with other characters, [Roboto](https://fonts.
   </tr>
   <tr>
     <td><code>body-short-02</code></td>
-    <td>This is for short paragraphs with no more than four lines and is commonly<br> used in the expressive type theme
+    <td>This is for short paragraphs with no more than four lines and<br> is commonly used in the expressive type theme
       for layouts.</td>
     <td>
       <strong>Type: </strong>BDSans<br>
