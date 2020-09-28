@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://github.com/Bewond/design-system/blob/master/docs/assets/BDS/BDS-Spacing.png" width="100%" alt="BDS" />
+</p>
+
 ## Spacing
 Every part of a UI should be intentional including the empty space between elements. The amount of space between items creates relationships and hierarchy.
 
