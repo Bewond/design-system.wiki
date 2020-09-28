@@ -66,7 +66,7 @@ Expressive type is reserved for use in editorial and digital marketing experienc
     <td><code>expressive-heading-01</code></td>
     <td>This is for component and layout headings.</td>
     <td>
-      <strong>Type: </strong>IBM Plex Sans<br>
+      <strong>Type: </strong>BDSans<br>
       <strong>Size: </strong>14px / .875rem<br>
       <strong>Line-height: </strong>20px / 1.25em<br>
       <strong>Weight: </strong>600 / Semi-Bold<br>
@@ -77,7 +77,7 @@ Expressive type is reserved for use in editorial and digital marketing experienc
     <td><code>expressive-heading-02</code></td>
     <td>This is for component and layout headings.</td>
     <td>
-      <strong>Type: </strong>IBM Plex Sans<br>
+      <strong>Type: </strong>BDSans<br>
       <strong>Size: </strong>16px / 1rem<br>
       <strong>Line-height: </strong>24px / 1.5em<br>
       <strong>Weight: </strong>600 / Semi-Bold<br>
@@ -88,7 +88,7 @@ Expressive type is reserved for use in editorial and digital marketing experienc
     <td><code>expressive-heading-03</code></td>
     <td>This is for component and layout headings.</td>
     <td>
-      <strong>Type: </strong>IBM Plex Sans<br>
+      <strong>Type: </strong>BDSans<br>
       <strong>Size: </strong>20px / 1.25rem<br>
       <strong>Line-height: </strong>28px / 1.75em<br>
       <strong>Weight: </strong>400 / Regular<br>
@@ -99,7 +99,7 @@ Expressive type is reserved for use in editorial and digital marketing experienc
     <td><code>expressive-heading-04</code></td>
     <td>Heading style</td>
     <td>
-      <strong>Type: </strong>IBM Plex Sans<br>
+      <strong>Type: </strong>BDSans<br>
       <strong>Size: </strong>28px / 1.75rem<br>
       <strong>Line-height: </strong>36px / 2.25em<br>
       <strong>Weight: </strong>400 / Regular<br>
@@ -110,7 +110,7 @@ Expressive type is reserved for use in editorial and digital marketing experienc
     <td><code>expressive-heading-05</code></td>
     <td>Heading style</td>
     <td>
-      <strong>Type: </strong>IBM Plex Sans<br>
+      <strong>Type: </strong>BDSans<br>
       <strong>Size: </strong>42px / 2.625rem<br>
       <strong>Line-height: </strong>50px / 3.125em<br>
       <strong>Weight: </strong>300 / Light<br>
@@ -121,7 +121,7 @@ Expressive type is reserved for use in editorial and digital marketing experienc
     <td><code>expressive-heading-06</code></td>
     <td>Heading style</td>
     <td>
-      <strong>Type: </strong>IBM Plex Sans<br>
+      <strong>Type: </strong>BDSans<br>
       <strong>Size: </strong>42px / 2.625rem<br>
       <strong>Line-height: </strong>50px / 3.125em<br>
       <strong>Weight: </strong>600 / Semi-Bold<br>
@@ -131,3 +131,98 @@ Expressive type is reserved for use in editorial and digital marketing experienc
 </table>
 
 ### Paragraphs and quotes
+<table>
+  <tr>
+    <th>Token</th>
+    <th>Description</th>
+    <th>Data</th>
+  </tr>
+  <tr>
+    <td><code>expressive-paragraph-01</code></td>
+    <td>Paragraph</td>
+    <td>
+      <strong>Type: </strong>BDSans<br>
+      <strong>Size: </strong>28px / 1.75rem<br>
+      <strong>Line-height: </strong>36px / 2.25em<br>
+      <strong>Weight: </strong>300 / Light<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>quotation-01</code></td>
+    <td>“Quote.”</td>
+    <td>
+      <strong>Type: </strong>IBM Plex Serif<br>
+      <strong>Size: </strong>24px / 1.5rem<br>
+      <strong>Line-height: </strong>30px / 1.875em<br>
+      <strong>Weight: </strong>400 / Regular<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>quotation-02</code></td>
+    <td>“Quote.”</td>
+    <td>
+      <strong>Type: </strong>IBM Plex Serif<br>
+      <strong>Size: </strong>42px / 2.625rem<br>
+      <strong>Line-height: </strong>50px / 3.125em<br>
+      <strong>Weight: </strong>300 / Light<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+</table>
+
+### Display
+_Warning_: Never use this style as the main headline.
+
+<table>
+  <tr>
+    <th>Token</th>
+    <th>Description</th>
+    <th>Data</th>
+  </tr>
+  <tr>
+    <td><code>display-01</code></td>
+    <td>Display</td>
+    <td>
+      <strong>Type: </strong>BDSans<br>
+      <strong>Size: </strong>54px / 3.375rem<br>
+      <strong>Line-height: </strong>64px / 4em<br>
+      <strong>Weight: </strong>300 / Light<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>display-02</code></td>
+    <td>Display</td>
+    <td>
+      <strong>Type: </strong>BDSans<br>
+      <strong>Size: </strong>54px / 3.375rem<br>
+      <strong>Line-height: </strong>64px / 4em<br>
+      <strong>Weight: </strong>600 / Semi-Bold<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>display-03</code></td>
+    <td>Display</td>
+    <td>
+      <strong>Type: </strong>BDSans<br>
+      <strong>Size: </strong>92px / 5.75rem<br>
+      <strong>Line-height: </strong>102px / 6.375em<br>
+      <strong>Weight: </strong>300 / Light<br>
+      <strong>Letter-spacing: </strong>-.64px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>display-04</code></td>
+    <td>Display</td>
+    <td>
+      <strong>Type: </strong>BDSans<br>
+      <strong>Size: </strong>92px / 5.75rem<br>
+      <strong>Line-height: </strong>102px / 6.375em<br>
+      <strong>Weight: </strong>600 / Semi-Bold<br>
+      <strong>Letter-spacing: </strong>-.64px<br>
+    </td>
+  </tr>
+</table>
