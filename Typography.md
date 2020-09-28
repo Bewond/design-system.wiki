@@ -50,10 +50,10 @@ BDSans can be used in conjunction with other characters, [Roboto](https://fonts.
   </tr>
   <tr>
     <td><code>body-long-01</code></td>
-    <td>This is commonly used in both the expressive and the productive type<br> theme layouts for long paragraphs with
+    <td>This is commonly used in both the expressive and the<br> productive type theme layouts for long paragraphs with
       more than four lines.<br> It is a good size for comfortable, long-form reading.<br> Use this for longer body copy
       in
-      components such as accordion or structured list.<br> Always left-align this type; never center it.</td>
+      components<br> such as accordion or structured list.<br> Always left-align this type; never center it.</td>
     <td>
       <strong>Type: </strong>Roboto<br>
       <strong>Size: </strong>14px / .875rem<br>
