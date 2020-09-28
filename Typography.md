@@ -20,8 +20,7 @@ BDS uses the open-source typeface BDSans (currently in development). It has been
 ## Other Typefaces
 BDSans can be used in conjunction with other characters, [Roboto](https://fonts.google.com/specimen/Roboto) and [IBM Plex](https://fonts.google.com/specimen/IBM+Plex+Sans) are recommended.
 
-## BDS Productive type set
-Productive type is reserved for use in product design, where the user needs to focus on tasks.
+## Basic type set
 
 ### Supporting styles
 | Token          | Description                                                                              | Data                                                                                                                        |
@@ -39,6 +38,9 @@ Productive type is reserved for use in product design, where the user needs to f
 | `body-short-02` | This is for short paragraphs with no more than four lines and<br>is commonly used in the expressive type theme for layouts.                                                                                                                                                                                                                          | **Type**: BDSans<br>**Size**: 16px / 1rem<br>**Line-height**: 22px / 1.375em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: 0px      |
 | `body-long-02`  | This is commonly used in the expressive type theme layouts<br> for long paragraphs with more than four lines.<br>The looser line height and larger size makes for comfortable,<br>long-form reading, in mediums that allow for more space.<br>This size type is rarely used for body copy in components.<br>Always left-align type; never center it. | **Type**: BDSans<br>**Size**: 16px / 1rem<br>**Line-height**: 24px / 1.5em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: 0px        |
 
+## Productive type set
+Productive type is reserved for use in product design, where the user needs to focus on tasks.
+
 ### Headings
 | Token                 | Description                                | Data                                                                                                                    |
 |-----------------------|--------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
@@ -53,4 +55,79 @@ Productive type is reserved for use in product design, where the user needs to f
 ## Expressive type sets
 Expressive type is reserved for use in editorial and digital marketing experiences which may require more dynamic typographic hierarchies and more variety in the Heading scale.
 
-[Todo]
+### Headings
+<table>
+  <tr>
+    <th>Token</th>
+    <th>Description</th>
+    <th>Data</th>
+  </tr>
+  <tr>
+    <td><code>expressive-heading-01</code></td>
+    <td>This is for component and layout headings.</td>
+    <td>
+      <strong>Type: </strong>IBM Plex Sans<br>
+      <strong>Size: </strong>14px / .875rem<br>
+      <strong>Line-height: </strong>20px / 1.25em<br>
+      <strong>Weight: </strong>600 / Semi-Bold<br>
+      <strong>Letter-spacing: </strong>.16px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>expressive-heading-02</code></td>
+    <td>This is for component and layout headings.</td>
+    <td>
+      <strong>Type: </strong>IBM Plex Sans<br>
+      <strong>Size: </strong>16px / 1rem<br>
+      <strong>Line-height: </strong>24px / 1.5em<br>
+      <strong>Weight: </strong>600 / Semi-Bold<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>expressive-heading-03</code></td>
+    <td>This is for component and layout headings.</td>
+    <td>
+      <strong>Type: </strong>IBM Plex Sans<br>
+      <strong>Size: </strong>20px / 1.25rem<br>
+      <strong>Line-height: </strong>28px / 1.75em<br>
+      <strong>Weight: </strong>400 / Regular<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>expressive-heading-04</code></td>
+    <td>Heading style</td>
+    <td>
+      <strong>Type: </strong>IBM Plex Sans<br>
+      <strong>Size: </strong>28px / 1.75rem<br>
+      <strong>Line-height: </strong>36px / 2.25em<br>
+      <strong>Weight: </strong>400 / Regular<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>expressive-heading-05</code></td>
+    <td>Heading style</td>
+    <td>
+      <strong>Type: </strong>IBM Plex Sans<br>
+      <strong>Size: </strong>42px / 2.625rem<br>
+      <strong>Line-height: </strong>50px / 3.125em<br>
+      <strong>Weight: </strong>300 / Light<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>expressive-heading-06</code></td>
+    <td>Heading style</td>
+    <td>
+      <strong>Type: </strong>IBM Plex Sans<br>
+      <strong>Size: </strong>42px / 2.625rem<br>
+      <strong>Line-height: </strong>50px / 3.125em<br>
+      <strong>Weight: </strong>600 / Semi-Bold<br>
+      <strong>Letter-spacing: </strong>0px<br>
+    </td>
+  </tr>
+</table>
+
+### Paragraphs and quotes
