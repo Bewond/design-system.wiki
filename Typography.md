@@ -23,12 +23,57 @@ BDSans can be used in conjunction with other characters, [Roboto](https://fonts.
 ## Basic typeset
 
 ### Supporting styles
-| Token          | Description                                                                              | Data                                                                                                                        |
-|----------------|------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| `code-01`        | This is for inline code snippets and smaller code elements.                              | **Type**: IBM Plex Mono<br>**Size**: 12px / .75rem<br>**Line-height**: 16px / 1em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: .32px     |
-| `code-02`        | This is for large code snippets and larger code elements.                                | **Type**: IBM Plex Mono<br>**Size**: 14px / .875rem<br>**Line-height**: 20px / 1.25em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: .32px |
-| `label-01`       | This is for field labels in components and error messages.                               | **Type**: Roboto<br>**Size**: 12px / .75rem<br>**Line-height**: 16px / 1em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: .32px     |
-| `helper-text-01` | This is for explanatory helper text that appears below a<br>field title within a component. | **Type**: Roboto<br>**Size**: 12px / .75rem<br>**Line-height**: 16px / 1em<br>**Weight**: 400 / Regular<br>**Letter-spacing**: .32px     |
+<table>
+  <tr>
+    <th>Token</th>
+    <th>Description</th>
+    <th>Data</th>
+  </tr>
+  <tr>
+    <td><code>code-01</code></td>
+    <td>This is for inline code snippets and smaller code elements.</td>
+    <td>
+      <strong>Type: </strong>IBM Plex Mono<br>
+      <strong>Size: </strong>12px / .75rem<br>
+      <strong>Line-height: </strong>16px / 1em<br>
+      <strong>Weight: </strong>400 / Regular<br>
+      <strong>Letter-spacing: </strong>.32px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>code-02</code></td>
+    <td>This is for large code snippets and larger code elements.</td>
+    <td>
+      <strong>Type: </strong>IBM Plex Mono<br>
+      <strong>Size: </strong>14px / .875rem<br>
+      <strong>Line-height: </strong>20px / 1.25em<br>
+      <strong>Weight: </strong>400 / Regular<br>
+      <strong>Letter-spacing: </strong>.32px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>label-01</code></td>
+    <td>This is for field labels in components and error messages.</td>
+    <td>
+      <strong>Type: </strong>Roboto<br>
+      <strong>Size: </strong>12px / .75rem<br>
+      <strong>Line-height: </strong>16px / 1em<br>
+      <strong>Weight: </strong>400 / Regular<br>
+      <strong>Letter-spacing: </strong>.32px<br>
+    </td>
+  </tr>
+  <tr>
+    <td><code>helper-text-01</code></td>
+    <td>This is for explanatory helper text that appears below<br> a field title within a component.</td>
+    <td>
+      <strong>Type: </strong>Roboto<br>
+      <strong>Size: </strong>12px / .75rem<br>
+      <strong>Line-height: </strong>16px / 1em<br>
+      <strong>Weight: </strong>400 / Regular<br>
+      <strong>Letter-spacing: </strong>.32px<br>
+    </td>
+  </tr>
+</table>
 
 ### Body
 <table>
