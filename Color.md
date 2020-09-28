@@ -52,6 +52,25 @@ There are two default themes. The light theme use White and Gray 10 backgrounds,
 | `overlay-01` | Background overlay | **Gray 100**<br>—<br>#161616 @ 50% |
 
 #### Interactive color tokens
+| Token | Role | Value |
+|--------------------|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------|
+| focus | Focus border;<br>Focus underline | Blue 60<br>—<br>#0f62fe |
+| inverse-focus-ui | Focus on high contrast moments | White<br>—<br>#ffffff |
+| hover-primary | $interactive-01 hover | Blue 60 hover<br>—<br>#0353e9 |
+| hover-primary-text | $interactive-01 text hover | Blue 70<br>—<br>#054ada |
+| hover-secondary | $interactive-02 hover | Gray 80 hover<br>—<br>#4c4c4c |
+| hover-ui | $ui-01 hover;<br>$ui-02 hover;<br>Transparent background hover | Gray 10 hover<br>—<br>#e5e5e5 |
+| hover-ui-light | “Light” variant hover | Gray 10 hover<br>—<br>#e5e5e5 |
+| hover-selected-ui | Selected row hover | Gray 20 hover<br>—<br>#cacaca |
+| inverse-hover-ui | Hover for $inverse-02 | Gray 80 hover<br>—<br>#4c4c4c |
+| active-primary | $interactive-01 active | Blue 80<br>—<br>#002d9c |
+| active-secondary | $interactive-02 active;<br>$inverse-01 active | Gray 60<br>—<br>#6f6f6f |
+| active-ui | $ui-01 active;<br>$ui-02 active | Gray 30<br>—<br>#c6c6c6 |
+| selected-ui | Selected UI elements | Gray 20<br>—<br>#e0e0e0 |
+| skeleton-01 | Skeleton state of graphics | Gray 10 hover<br>—<br>#e5e5e5 |
+| skeleton-02 | Skeleton state of texts | Gray 30<br>—<br>#c6c6c6 |
+| disabled-01 | Disabled fields;<br>Disabled backgrounds;<br>Disabled border | Gray 10<br>—<br>#f4f4f4 |
+| disabled-02 | Disabled elements on $disabled-01;<br>Disabled label;<br>Disabled text on $disabled-01;<br>Disabled icons;<br>Disabled border | Gray 30<br>—<br>#c6c6c6 |
 
 ### Gray 100
 #### Core color tokens
