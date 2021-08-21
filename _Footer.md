@@ -1,2 +1,2 @@
 **BDS** — Bewond Design System \
-[design.bewond.com](https://design.bewond.com)
+[bewond.com/design](https://bewond.com/design)
