@@ -1,3 +1,7 @@
+<p align="center">
+(Archived documentation. Refer to <a href="https://bewond.com/design">bewond.com/design</a> for the updated version)
+</p>
+
 ## Grid
 The grid is the geometric foundation of all the visual elements of Bewond Design, from typography to columns, boxes, icons, and illustrations. It provides structure and guidance for all creative decision-making.
 
