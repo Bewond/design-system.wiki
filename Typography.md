@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/Bewond/design-system/blob/master/docs/assets/BDS/BDS-Typography.png" width="100%" alt="BDS" />
+(Archived documentation. Refer to <a href="https://bewond.com/design">bewond.com/design</a> for the updated version)
 </p>
 
 ## Typography
