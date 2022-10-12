@@ -1,3 +1,7 @@
+<p align="center">
+(Archived documentation. Refer to <a href="https://bewond.com/design">bewond.com/design</a> for the updated version)
+</p>
+
 ## Motion
 
 ### Productive motion
